@@ -1,5 +1,7 @@
 # CRM de Captação e Automação
 
+![Tela do CRM](crm.png)
+
 Sistema para organizar a captação de clientes, acompanhar cada oportunidade e automatizar o follow-up — sem depender de planilhas soltas ou da memória da equipe.
 
 ## O problema
